@@ -1,0 +1,6 @@
+{
+  "name": "Agent Escrow",
+  "description": "AI-agent-driven freelance escrow powered by Primus zkTLS deliverable verification and BNB Chain Testnet smart contracts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

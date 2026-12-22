@@ -1,0 +1,56 @@
+<svg width="360" height="80" viewBox="0 0 360 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shieldStroke" x1="10" y1="5" x2="54" y2="59" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7" />
+      <stop offset="52%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="wordmarkGrad" x1="138" y1="20" x2="310" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7" />
+      <stop offset="55%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+  <rect width="360" height="80" rx="16" fill="#070B14" />
+  <g transform="translate(14, 8)">
+    <path
+      d="M32 5C39.5 8.5 47 10.5 54 11.5V31C54 44 45.5 53.5 32 59C18.5 53.5 10 44 10 31V11.5C17 10.5 24.5 8.5 32 5Z"
+      fill="rgba(16,185,129,0.08)"
+      stroke="url(#shieldStroke)"
+      stroke-width="2.4"
+      stroke-linejoin="round"
+    />
+    <g stroke="#34D399" stroke-width="2.2" stroke-linecap="round" opacity="0.9">
+      <path d="M14 33H18" />
+      <path d="M14 39H17" />
+      <path d="M50 33H46" />
+      <path d="M50 39H47" />
+    </g>
+    <path
+      d="M24.5 28V22.5C24.5 18.4 27.8 15 32 15C36.2 15 39.5 18.4 39.5 22.5V28"
+      stroke="#A7F3D0"
+      stroke-width="2.8"
+      stroke-linecap="round"
+    />
+    <rect
+      x="21"
+      y="28"
+      width="22"
+      height="18"
+      rx="5"
+      fill="rgba(20,184,166,0.22)"
+      stroke="#34D399"
+      stroke-width="2.2"
+    />
+    <circle cx="32" cy="36" r="3" fill="#FFFFFF" />
+    <path d="M32 38.5V42" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="32" cy="9.5" r="2" fill="#6EE7B7" />
+    <circle cx="54" cy="31" r="2" fill="#2DD4BF" />
+  </g>
+  <text x="90" y="38" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">
+    Primus <tspan fill="url(#wordmarkGrad)">Agent Escrow</tspan>
+  </text>
+  <text x="91" y="57" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="1.6">
+    SMART LOCK · ZKTLS VERIFIED
+  </text>
+</svg>
